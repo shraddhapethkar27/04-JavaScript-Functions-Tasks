@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Largest of Two Numbers</title>
+  </head>
+  <body>
+    <script>
+      function max(a, b) {
+        if (a > b) return a;
+        else return b;
+      }
+
+      let num1 = Number(prompt("Enter First Number"));
+      let num2 = Number(prompt("Enter Second Number"));
+
+      document.write("Largest Number = " + max(num1, num2));
+    </script>
+  </body>
+</html>
